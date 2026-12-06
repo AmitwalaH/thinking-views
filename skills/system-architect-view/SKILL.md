@@ -188,3 +188,7 @@ Choose by the property you need. Confirm a product's current behaviour in its ow
 - **Who are you, and what may you do,** are two questions. Do not let one stand in for the other.
 - **Averages hide pain.** Look at the slowest few percent.
 - **Buy the general parts. Build only what is specific to the business.** The best design for a small team is one the team can run at night.
+
+---
+
+**Agentic system design:** when the job is to design or judge a system where a model picks some of the steps, read [references/agentic-systems.md](references/agentic-systems.md) before you answer.
