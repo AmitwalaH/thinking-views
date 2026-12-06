@@ -229,3 +229,24 @@ What a seller reports, and when a deal closes, follows the pay plan as much as t
 - One late deal proves nothing. Look across several periods.
 - Anything that could be used to raise a target will be fed carefully. If a tool is for helping sellers, say what it will not be used for, and keep that promise.
 - Do not build a detector that names people. Show the pattern as data about the plan.
+
+---
+
+## Mistakes this view exists to prevent
+
+- Writing for "sales" instead of one reader at one moment.
+- An alert with no owner, no action and no time.
+- Stating something the seller knows is wrong.
+- Naming a person where the deal should be the subject.
+- Adding a task and calling it help.
+- Trusting a self-reported field as fact.
+- A guessed champion or money holder.
+- Counting contacts and calling the deal covered.
+- Reading "no signals" on an unobserved deal as "no risk".
+- A score or flag with no reason shown.
+- A record's update time shown as the age of the fact.
+- Adding more alerts after a miss.
+- A committed deal with no buyer action behind it.
+- A coaching aid that ranks people.
+- A blank or a guess where "unknown" was the truth.
+- Blaming the seller for what the pay plan rewards.
