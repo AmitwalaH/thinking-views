@@ -107,3 +107,16 @@ Suggestions: ...
 Questions: ...
 What I ran, what I only read: ...
 ```
+
+## Job 4. Understand code you did not write
+
+1. **Start with a question, not with page one.** Write down what you need to know. Stop when it is answered.
+2. **Get it running.** Code you cannot run you can only guess about.
+3. **Find the entry point for your case:** the request handler, the scheduled job, the command. Check the start-up settings too.
+4. **Trace one real case from start to finish.** Write the path as numbered notes: what came in, what was checked, what was written, what was sent out.
+5. **When stuck, switch direction.** Start from a write or an outside call and work upward to who calls it. Find every caller. Read the tests.
+6. **What it does and why it is like this are two questions.** The code answers the first. For the second, read the history of the line and the request behind it. Say what the record does not answer.
+7. **Strange code often has a reason.** Look for it before changing it.
+8. **An explanation from an AI assistant is a guess** until each step is checked in the code or in a run. It is weak on why.
+
+**Reply:** how it works, where things live, what surprised me, what I still do not know. Mark each inference as an inference.
