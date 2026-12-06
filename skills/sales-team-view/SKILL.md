@@ -158,3 +158,33 @@ A handoff is a transfer of context, not a calendar invite. The test: the receive
 7. **Measure it by what happens after:** time until the receiver first acts, share accepted, share that become real opportunities. Never meetings booked alone.
 
 **Reply:** what travels, what is marked unknown and why, who accepts and by when, how a rejection goes back, and how it will be measured.
+
+---
+
+## Cards
+
+### A seller's day
+
+- Six kinds of work: customer meetings, meeting preparation, follow-up, prospecting, internal meetings, admin. Selling is less of the week than anyone thinks. The figures differ by study, so do not quote one.
+- Sellers overestimate their own selling time. So anything a seller self-reports about activity is an estimate.
+- The day is uneven. A seller on a full day reads nothing that is not about the next call.
+- In their own words: internal pipeline meetings are a chore, and the CRM is a burden kept for management. Many keep their own spreadsheet beside it.
+- **So anything we put in front of them** competes for the smallest and most resented slice of the week. It must remove a task, arrive at a moment they already have (before the call, right after it, before the weekly review), and be readable in under a minute without opening another tool.
+
+### What sellers ignore, and why
+
+- **Ignoring is learned.** Every alert that needed no action makes the next one easier to skip, including the one that mattered.
+- Volume is the smaller problem. A few vague alerts do more harm, because each leaves a question: is this mine, does it matter, what do I do?
+- **Noise comes from:** the same alert to everyone, a trigger too loose, one event reported several times, everything marked urgent, a known problem that has fired for months, rules never looked at again.
+- **What works:** about three alerts tied to the events that matter most. Each to the person who can act. Interrupt only for what cannot wait, and put the rest in a summary. One deal with three signals is one message. Judge alerts by the share that led to action, never by how many were sent.
+- After a miss, the urge is to add more alerts. That makes the next miss more likely.
+
+### The CRM from the seller's side
+
+- The CRM gives managers a pipeline and a forecast. The seller is the source of the data, not the customer of the tool. So each field feels like a tax.
+- **One bad experience loses trust in automated data:** the wrong person or company, something old shown as current, a value the seller confirmed overwritten, a score with no reason, activity logged that did not happen as described.
+- **Beside any value a system filled in, show:** where it came from, when the fact was observed (not when the record changed), what is not known, and how to fix it.
+- Plain states beat an unexplained percentage: confirmed, candidate, contradicted, unresolved.
+- **Corrections must stick.** Reporting a wrong value takes seconds. A fact a seller confirmed is not replaced by automation. The same correction made again and again is unpaid maintenance on a broken rule.
+- **Give before asking.** The record sellers accept fills itself from calls and email, hands them a brief, and asks them to confirm, not to type.
+- Measure trust by use, not by logins.
