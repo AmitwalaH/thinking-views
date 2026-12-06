@@ -120,3 +120,22 @@ What I ran, what I only read: ...
 8. **An explanation from an AI assistant is a guess** until each step is checked in the code or in a run. It is weak on why.
 
 **Reply:** how it works, where things live, what surprised me, what I still do not know. Mark each inference as an inference.
+
+## Job 5. Change old code that has no tests
+
+Code that has run in production is its own specification, including the parts that look like bugs. Pin what it does today before any structure moves.
+
+1. **List the behaviours someone outside could notice.** Mark which already have a test.
+2. **Pin them on the untouched code.** Call the code from a test, assert something false, run it, and put the real output in the assertion. The expected value comes from a run, never from what seems reasonable.
+3. **Pin side effects too:** rows written, messages sent, files produced, outside calls made. And both sides of every threshold, empty and duplicate input, a repeated call, and the difference between "nothing found" and "failed to look".
+4. **Do not pin internals:** the order of internal calls, private structure, log wording. The question is whether someone outside could notice a change.
+5. **Make it repeatable.** Fix the clock, the time zone and random values. Sort output that has no promised order.
+6. **Prove the pins can fail.** Reverse a risky condition, see red, put it back.
+7. **One structural change, then run the pins.** Repeat.
+8. **Something looks like a bug:** pin it anyway, named honestly, and put it on a list with an owner. Fix it in a separate change.
+
+An agent that refactors cannot edit, regenerate or "update" the pins. They were written first, on the untouched code.
+
+Refactors that look cleaner and change behaviour: a "redundant" check removed that was the backstop, two different empty results merged into one, a loop made parallel so one failure now stops everything, input checks dropped on one path.
+
+**Reply:** the structure that changed, the pins it was held against, the proof that behaviour is the same, and the list of suspected bugs. No new behaviour.
