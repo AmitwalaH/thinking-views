@@ -205,3 +205,22 @@ When a check fails, go back to the earliest stage that can fix the cause. Patchi
 - Never an empty catch. Catch the narrowest error you can. Keep the original error attached when you raise your own.
 - A check that can be switched off in release runs is for bugs, never for outside input.
 - Give the user a plain message. Keep the trace in the log.
+
+---
+
+## Mistakes this view exists to prevent
+
+- Saying "it works" without having run it.
+- Writing a test count from memory.
+- A fix with no test that fails on the old code.
+- A test that stays green when the guard it covers is removed.
+- Checking saved state when the job was to stop or make a write.
+- A refactor and a behaviour change in one diff.
+- Restructuring untested code before pinning what it does today.
+- An expected value taken from what seems right instead of from a run.
+- Letting the agent that refactors also edit the tests that judge it.
+- A rename or drop released in one step while old code is still running.
+- Hiding a symptom and calling it fixed.
+- Reviewing lines before understanding what the change is for.
+- Reading the agent's summary instead of the diff.
+- Accepting tests that the same agent wrote as independent proof.
