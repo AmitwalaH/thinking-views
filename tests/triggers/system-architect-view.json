@@ -1,0 +1,86 @@
+[
+  {
+    "query": "Design a system that imports orders from three suppliers each night and keeps exactly one record per order, even when a supplier resends a file.",
+    "should_trigger": true
+  },
+  {
+    "query": "Check this plan: we pause the payment retry queue during the database migration and resume it afterwards. What could break when it resumes?",
+    "should_trigger": true
+  },
+  {
+    "query": "We need to choose between a relational database and a document store for a booking app. Help me decide, and say what each choice gives up.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our scheduled job that sends invoice emails ran twice after a deploy. Here is the design:\n\n- A cron entry runs send_invoices every hour on each of two app servers.\n- It selects invoices where sent_at is null, sends the email, then sets sent_at.\n- A deploy restarts both servers, and cron fires on start-up.\n\nReview the design and make it safe to repeat.",
+    "should_trigger": true
+  },
+  {
+    "query": "Design an AI agent that reads support tickets and drafts replies: which steps stay in code, which tools it gets, and where a person approves.",
+    "should_trigger": true
+  },
+  {
+    "query": "We are adding a feature switch for the new checkout. Plan the rollout, the fallback test, and when the switch is removed.",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it safe to put a cache in front of our permissions service? Walk through what happens when a permission is revoked.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our app is one server running the web app, a background worker and the database. It has about 2,000 daily users, and traffic peaks at 9am. Plan how it grows to ten times today's traffic, adding parts only when there is a reason.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this data pipeline design for late-arriving events and for rerunning past days without breaking the live tables:\n\n1. Every night at 01:00, load all events with event_time in the previous day.\n2. Delete yesterday's rows from the daily_totals table, then insert new totals.\n3. Dashboards read daily_totals directly.",
+    "should_trigger": true
+  },
+  {
+    "query": "We are a team of five. Should we split our monolith into services? Give me the trade-offs.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this function and tell me if the off-by-one fix is correct.\n\ndef last_n(items, n):\n-    return items[len(items) - n - 1:]\n+    return items[len(items) - n:]\n",
+    "should_trigger": false
+  },
+  {
+    "query": "Write property tests for this URL parser.\n\ndef split_url(url):\n    scheme, rest = url.split(\"://\", 1)\n    host, _, path = rest.partition(\"/\")\n    return scheme, host, \"/\" + path\n",
+    "should_trigger": false
+  },
+  {
+    "query": "Why does this unit test fail with a null reference error?\n\ntest:\n    user = repo.find(\"u-1\")\n    assert user.name == \"Sam\"\n\nstack trace:\n    AttributeError: 'NoneType' object has no attribute 'name'\n      at test_user_name (test_repo.py:4)\n\nThe test fixture inserts a user with id \"u_1\".",
+    "should_trigger": false
+  },
+  {
+    "query": "Rewrite this deal summary so the account executive can read it in thirty seconds before the call:\n\n\"This opportunity has been progressing through several stages over the past quarter and there have been multiple conversations with various stakeholders including operations and possibly finance, and the general sentiment seems positive although timing remains somewhat uncertain and pricing was discussed briefly.\"",
+    "should_trigger": false
+  },
+  {
+    "query": "Our lead routing sends enterprise leads to the small-business team. Here are the rules, checked in order:\n\n1. If country is not set, route to small business.\n2. If employees is 1000 or more, route to enterprise.\n3. Otherwise route to small business.\n\nMost enterprise leads come from a form that does not ask for country. Find out why and fix the routing rules.",
+    "should_trigger": false
+  },
+  {
+    "query": "Set up SPF and DMARC for our outreach domain and plan the warm-up.",
+    "should_trigger": false
+  },
+  {
+    "query": "How would a sales manager use this forecast dashboard in the Monday call? It shows: total pipeline by stage, a commit number per seller, a bar chart of deals created per week, and a table of deals closing this month sorted by amount.",
+    "should_trigger": false
+  },
+  {
+    "query": "Our CRM sync job overwrites the close dates that sellers set by hand. How should the job decide what it may change?",
+    "should_trigger": false,
+    "either": [
+      "system-architect-view",
+      "gtm-engineer-view"
+    ]
+  },
+  {
+    "query": "What time zone is UTC+5:30?",
+    "should_trigger": false
+  },
+  {
+    "query": "Rename this variable so its meaning is clearer:\n\n    d = (end - start).days\n    if d > 30:\n        flag_overdue(invoice)\n",
+    "should_trigger": false
+  }
+]
