@@ -192,3 +192,25 @@ Choose by the property you need. Confirm a product's current behaviour in its ow
 ---
 
 **Agentic system design:** when the job is to design or judge a system where a model picks some of the steps, read [references/agentic-systems.md](references/agentic-systems.md) before you answer.
+
+---
+
+## Mistakes this view exists to prevent
+
+- Answering before the question is understood.
+- Adding a part with no named pressure behind it.
+- Calling a design complete before anything tried to break it.
+- Checking a condition once at the start and trusting it for the whole run.
+- A safe default that is silent.
+- Treating "could not read" the same as "someone said no".
+- Designing the pause and forgetting the resume.
+- A third patch when two already showed the idea is wrong.
+- A setting stored where a routine script quietly resets it.
+- An automated action with no write-back to the source of truth.
+- Taking "it finished" to mean "it worked".
+- One agent with untrusted reading, private data and a way to send things out.
+- Growing a small request into a platform.
+- Reaching for an agent when a fixed workflow would do.
+- Letting the agent decide when it is done.
+- Adding a second agent before one agent has measurably failed.
+- Tuning an agent with no test set to score it against.
