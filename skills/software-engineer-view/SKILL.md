@@ -72,3 +72,38 @@ Read your own "still open" list as if each line were a bug.
 7. **Say it in two sentences:** what was wrong, and why the change fixes it. If you cannot, you found a change that hides it.
 
 **Reply:** what was broken, the cause, the fix, how it was verified, with the failing and then passing output pasted as it printed.
+
+## Job 3. Review a change
+
+The same bar for anyone's code, a person's or an agent's. The one who submits it owns it. If they cannot explain a change, it is not ready.
+
+1. **Intent first,** from the request, not from the description. The description says what was produced, not what was asked.
+2. **Is it ready?** Checks green, one concern, a size a person can hold in mind.
+3. **Is the approach right, and in the right place?** Raise this before any line comment.
+4. **Correctness:** logic, edges, error paths, the same thing running twice or at once.
+5. **Effects outside the diff:** callers, saved data, cached values, anything that must keep working with the old version during a rollout. Look where a search stops: a stored column, a wire format, a setting, code three steps downstream.
+6. **Safety:** input checked on the server side, access checked per resource, no secrets in code or logs, each new dependency needed and real.
+7. **Cost at real size:** a query inside a loop, unbounded work.
+8. **The tests.** Read them as closely as the code, with the two imagined edits.
+9. **Names last.**
+
+For code an agent wrote, also hunt for:
+- Things that do not exist: a method, an import or a package that only sounds right.
+- Out of scope: files reformatted or renamed that the task did not need.
+- Tests made to pass: checks removed, tests skipped, tolerances widened, expected outputs regenerated.
+- Tests that are not independent: an agent that misread the task writes tests that pass for its own wrong code.
+- Hidden failures: a broad catch, a default value that hides a fault, placeholder logic.
+- A second helper for something the codebase already has.
+
+**A finding you did not run is a question, not a finding.** Mark each comment: must change, suggestion, or question. Say what, why, and what you want done. About the code, never the person.
+
+A reviewer who saw how the code was built tends to accept the builder's reasoning. A fresh reviewer gets only the diff and the request.
+
+**Reply:**
+```
+Verdict: ...
+Must change (trigger, effect, who is hurt, proof level), by file and function: ...
+Suggestions: ...
+Questions: ...
+What I ran, what I only read: ...
+```
