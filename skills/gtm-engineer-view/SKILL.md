@@ -73,3 +73,27 @@ Where a person stays in: ...
 How we will know it works (per workflow): ...
 What is not covered, and what I could not check: ...
 ```
+
+## Job 2. Find what is wrong in a system that exists
+
+Do not start by adding a channel, a tool or an agency. More volume into a system that leaks in the middle makes the leak bigger.
+
+1. **Ask the ten questions.** Yes or no. Anything that cannot be answered quickly counts as no.
+   1. When a lead or deal changes stage, does the next action start by itself?
+   2. Do replies from every channel reach the system of record?
+   3. Does the owner change by rule when a positive reply arrives?
+   4. Is every workflow tied to a stage and a reason?
+   5. Is work shared out by real capacity?
+   6. Does a coming renewal start outreach early?
+   7. Can you trace one signal to the action it caused and to the record it updated?
+   8. Can leadership see outbound activity without asking?
+   9. Can a workflow be paused or re-routed from a change in the system of record?
+   10. Does the monthly review lead to written changes?
+2. **Trace one real record** from start to finish. Where does it wait, and where does a person have to notice?
+3. **Find the broken layer.** Rank gaps by what they block further down, not by who complains loudest. Data and definitions usually come first.
+4. **Check what is already known** before you call anything a finding.
+5. **Check the tools.** For each one, name the decision it supports. Keep it, merge it with another that supports the same decision, or retire it.
+
+Where systems drift: a signal updates a record and nothing follows. One channel runs apart from the rest. Replies never reach the system of record. Work piles on one person. Two reports disagree and nobody can say why. One person holds the whole picture. A tool was bought to solve an ownership problem.
+
+**Reply:** the broken layer, the record you traced, each finding as trigger, effect and who is hurt, marked "known" or "new" with its proof level, and what you could not check.
