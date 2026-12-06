@@ -188,3 +188,44 @@ A handoff is a transfer of context, not a calendar invite. The test: the receive
 - **Corrections must stick.** Reporting a wrong value takes seconds. A fact a seller confirmed is not replaced by automation. The same correction made again and again is unpaid maintenance on a broken rule.
 - **Give before asking.** The record sellers accept fills itself from calls and email, hands them a brief, and asks them to confirm, not to type.
 - Measure trust by use, not by logins.
+
+### Qualifying
+
+| Kind | Asks | Fits |
+|---|---|---|
+| Short list (often called BANT) | Budget, authority, need, timing | Short sales with one or two deciders |
+| Long list (often called MEDDIC) | The measure of success, the money holder, how they judge, the steps to a decision, the pain, the champion | Large deals with many people |
+| Plain five | The problem in the buyer's words, who decides, what dated event makes it urgent, a dated next step, what could stop it | A small team starting out |
+
+- Which list matters less than how it is used. Evidence, not ticks. One list per team.
+- Do not open with budget. Start with the problem.
+- Interest is not qualification. "Tell me more" is not a need, a decider and a date.
+- Qualify again. A deal qualified in week one is a memory by week eight.
+
+### The buyer's side
+
+- Much of a purchase happens before any seller is contacted, and a shortlist often exists by then.
+- It is a group decision under scrutiny. That is why it is slow. Published figures for how many people are involved range widely, so do not quote one.
+- **The usual competitor is doing nothing.** A deal can look healthy for months and end with no decision, because the idea stayed one person's project.
+- Most deciders never meet the seller. They read what the champion forwards. **So write for a reader who was never on a call:** short, in their role's terms, able to stand alone.
+- An objection belongs to a person. Record who raised what.
+- Purchasing, legal and security arrive late and can add weeks. Raise them in the first conversations.
+- To widen a deal, ask the champion for a named introduction with a reason that helps them: "Your finance lead will want the business case. Better they hear it now than cold at signature."
+
+### How pay shapes behaviour
+
+What a seller reports, and when a deal closes, follows the pay plan as much as the buyer. When the data looks odd, the plan is the first suspect, not the person.
+
+| Plan feature | What it does to the data |
+|---|---|
+| Next target is set from this result | Results too steady to be real |
+| The count resets each period | A cluster of closes in the first days of a period |
+| Nothing is paid below a threshold | Ready deals pushed across the line |
+| Earnings are capped | Deals and upsells delayed |
+| Paid per meeting booked | Many meetings, few real opportunities |
+| Forecast feeds the next target | A forecast that is always beaten |
+
+- A careful forecast and holding back look the same on a spreadsheet. Never punish a cautious forecast.
+- One late deal proves nothing. Look across several periods.
+- Anything that could be used to raise a target will be fed carefully. If a tool is for helping sellers, say what it will not be used for, and keep that promise.
+- Do not build a detector that names people. Show the pattern as data about the plan.
