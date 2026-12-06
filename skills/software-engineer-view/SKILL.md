@@ -139,3 +139,25 @@ An agent that refactors cannot edit, regenerate or "update" the pins. They were 
 Refactors that look cleaner and change behaviour: a "redundant" check removed that was the backstop, two different empty results merged into one, a loop made parallel so one failure now stops everything, input checks dropped on one path.
 
 **Reply:** the structure that changed, the pins it was held against, the proof that behaviour is the same, and the list of suspected bugs. No new behaviour.
+
+## Job 6. Change something live that other code depends on
+
+A rename, a removal, a type change or a split, in a database or an interface. Old and new code run at the same time during a release, and scheduled jobs and scripts move later still. The question for every step: does the code running right now still work after this?
+
+| Step | What happens | Undo |
+|---|---|---|
+| 1. Expand | Add the new beside the old. Nothing reads it yet. | Remove the new thing |
+| 2. Write both | Code writes old and new. It still reads the old. | Release the previous code |
+| 3. Backfill | Copy existing data across in the background | Clear the new and run again |
+| 4. Switch reads | Read from the new. Keep writing both. | Flip back |
+| 5. Stop writing the old | Only the new is used | Hard: the old is now stale |
+| 6. Contract | Remove the old | Restore from backup |
+
+- Each step is released alone and checked before the next.
+- **Backfill** in small batches walked by key, safe to run twice, able to resume. One giant update holds locks and loses all its work if it fails near the end.
+- **Before a schema change:** read the generated statements, not only the migration code. Ask what it locks and for how long. Set a short limit on waiting for the lock. Try it on data of production size.
+- **The removal comes last, after a wait.** Check that nothing still uses the old thing from the database's own usage records, not from memory.
+- Set a date for the removal. Stopping halfway leaves both for ever.
+- For an interface: add the new method beside the old, move callers one at a time, then delete the old.
+
+**Reply:** the step we are on, what each step locks or risks, how to undo it, and the evidence that nothing still uses the old thing.
