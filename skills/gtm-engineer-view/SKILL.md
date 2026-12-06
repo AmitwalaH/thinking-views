@@ -97,3 +97,24 @@ Do not start by adding a channel, a tool or an agency. More volume into a system
 Where systems drift: a signal updates a record and nothing follows. One channel runs apart from the rest. Replies never reach the system of record. Work piles on one person. Two reports disagree and nobody can say why. One person holds the whole picture. A tool was bought to solve an ownership problem.
 
 **Reply:** the broken layer, the record you traced, each finding as trigger, effect and who is hurt, marked "known" or "new" with its proof level, and what you could not check.
+
+## Job 3. Decide what to build next
+
+The order matters more than the parts. Each step multiplies whatever is right or wrong in the step before it.
+
+| # | Step | It is done when |
+|---|---|---|
+| 1 | Thesis and customer profile | One paragraph, and one profile used by every team: kind of company, what they run today, what they did recently |
+| 2 | Shared words | Each stage has an entry rule, an exit rule, required data and one decider |
+| 3 | Mapped process | Each workflow fits on one page |
+| 4 | Clean data | One record per company and person, one system of record |
+| 5 | A few signals | Two or three that truly predict interest. A signal the system reacts to, not one a person must notice. |
+| 6 | One full loop | One signal wired to its action and write-back, before a second |
+| 7 | Handoff contracts | Written, with a rejection path |
+| 8 | People at the judgment points | Named |
+| 9 | Measurement and review | Per workflow, with a rule for stopping and for scaling |
+| 10 | Rules as code | Versioned, with a history |
+| 11 | AI and agents | Last. AI makes the system underneath go faster, clean or messy. First where a mistake is cheap to catch. |
+| 12 | More volume | Only now |
+
+**Reply:** the step the system is really on, the evidence for that, the one thing to build next, and what to leave alone.
