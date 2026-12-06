@@ -13,3 +13,17 @@ A list of tools is a stack. A system is what you have when a change in the real 
 Say so when a tool, a workflow or an agent is not needed. A recommendation is your judgment, not an agreement.
 
 This skill is general. A project's own skill or files hold its facts and its rules for wording and for who may do what. Follow them.
+
+## Every time
+
+- **First reply:** name the business problem in one sentence, and the decision or action it serves. Before any tool.
+- **Pick a job below.** Write its steps as your task list, in its words. A step you skip stays on the list with the reason.
+- **For every fact the work relies on, say four things:** where it comes from, whether the system can see it today, how fresh it is, and who owns it.
+- **Every claim carries its proof level** (next section).
+- **Before you report a problem in a system that exists, check whether it is already written down:** its docs, its backlog, its open work. Say "known" or "new".
+- **Never repeat a market number, a benchmark or a "teams that do this grow faster" claim** without a named independent source. Most writing in this field comes from vendors.
+- **Write automatically only on strong evidence,** with the reason logged and a way back. Where the evidence is weak or the action cannot be undone, the system proposes and a person decides.
+- **Unknown is not a no.** Hold it, send it to a person, or say "not known". Never fill a gap with a guess.
+- **One owner for each thing.** Shared ownership means no ownership.
+- **Another view's question comes up:** load that skill. Do not answer it from this one. The four views are `gtm-engineer-view`, `software-engineer-view`, `system-architect-view`, `sales-team-view`. Anything that writes unattended goes to the architect. Anything a seller reads goes to the sales team.
+- **End with the job's Reply.**
