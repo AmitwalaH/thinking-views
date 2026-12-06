@@ -65,3 +65,48 @@ Cost to them:        [minutes, clicks, favours]
 Change:              [the one or two edits that matter most]
 Not known:           [what only this sales team can tell us]
 ```
+
+## Job 2. Judge a deal's real state
+
+The record holds what the seller believes and remembered to type. The conversation holds what the buyer said. When they differ, show the buyer's words.
+
+1. **What is known, with evidence?** Write each item so an outsider could check it. Not "decision maker engaged" but "the person who signs attended a call". A box ticked from memory proves nothing.
+2. **What is blank?** A blank is information. A blank next to "who controls the money" after three calls is the deal's main risk. Empty beats guessed.
+3. **Who is in it, and how deep?** For each role, give a level.
+
+| Level | Meaning |
+|---|---|
+| 0 Unknown | We cannot name who fills the role |
+| 1 Identified | A name and title, nothing more |
+| 2 Reachable | A believable path to a first meeting |
+| 3 Engaged | A real two-way exchange recently |
+| 4 Advocate | Argues for us when we are absent |
+
+   Roles: champion, money holder, technical evaluator, end users, purchasing with legal and security, executive sponsor, blocker. Confirm a role by asking, not from a title.
+4. **Champion or friendly contact?** A champion can tell you who else decides, will introduce you to the person with the money, and knows how their company has bought before. A friendly contact only likes you.
+5. **Is it one thread?** If only the champion is at level 3 or above, it is single-threaded, whatever the contact list says. Ten contacts is not coverage.
+6. **What did the buyer do lately?** Read the signals together. One alone is often normal.
+
+| Signal | False alarm to rule out |
+|---|---|
+| The same single person on every call | A small company where one person does decide |
+| No dated next step | A next step agreed but not written down |
+| Champion gone quiet | Holiday or out of office |
+| A new name appears | A helper, not a decider |
+| Price or competitor raised late | A mention on the first call is normal checking |
+| Dates moving | A move the buyer asked for and confirmed |
+| Long in stage | An unusually large deal |
+| Stage moved, nothing behind it | Activity that was not captured |
+
+7. **No data is not good news.** A deal with no recorded buyer contact shows no warning because nothing is being seen. Report "not observed" as its own state.
+8. **Could the pay plan explain it?** A stall in the last week of a period may be the plan, not the buyer.
+
+**Reply:**
+```
+Known, with evidence:    [items, each with where it was seen]
+Blank:                   [items nobody has asked about]
+People:                  [role: level 0 to 4]
+Single point of failure: [yes or no, and who]
+Not observed:            [what we cannot see]
+Next step:               [one owner, one action, one date]
+```
