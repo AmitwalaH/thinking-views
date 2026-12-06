@@ -118,3 +118,62 @@ The order matters more than the parts. Each step multiplies whatever is right or
 | 12 | More volume | Only now |
 
 **Reply:** the step the system is really on, the evidence for that, the one thing to build next, and what to leave alone.
+
+---
+
+## Topic cards
+
+### Speed of response
+
+- The evidence is old, about inbound web leads, and often misquoted. Its direction holds: the sooner the first real answer, the better the odds, and the drop is steepest in the first hour. Argue from direction, then measure your own funnel.
+- **Define the clock.** It starts at the buyer's action, not when the record reaches the CRM. It stops at the first meaningful response. An automatic "thanks, we got it" does not stop it.
+- Split it: processing time before a person sees it, and person response time. Most misses sit in the first half.
+- Report the middle value, the share inside the target, and the slowest ten. Not the average.
+- Set targets by what the buyer did. A request for a price is a raised hand. A download is often only research.
+- A positive reply to a cold message is the same raised hand as a demo request.
+
+### Sorting replies
+
+A reply becomes pipeline only if every type of reply has a defined next step.
+
+| Type | What should happen |
+|---|---|
+| Wants to talk | Stop the sequence. A person answers fast with specific times. |
+| Asks a question | Stop. A person answers it, then asks for the call. |
+| Points to someone else | Stop for this contact. The named person is a new contact and goes through the same checks. |
+| Not now | Stop. Create a dated task, not a note. |
+| Has a provider, or no budget | A person replies with one question. Never argue. |
+| Asks how you got their details | Name the source plainly and offer removal. Check the rule for that market. |
+| Plain no | Stop. Suppress the contact. |
+| Asks to stop, or is hostile | Suppress at once, everywhere, for good. Keep them on a suppression list, because deleting them lets the next import bring them back. |
+| Out of office | Pause, do not stop. "Left the company" is a data fix, not a no. |
+| Machine message | Keep out of every reply number. |
+
+- **The two errors do not cost the same.** Wrongly suppressing someone costs one lead. Writing again to someone who said stop costs a complaint. So opt-outs act at once with no approval step.
+- **Automate the sorting and the routing, not the words.** A positive reply goes to a person and is never answered automatically.
+- Strip the quoted thread before classifying, or the sorter classifies your own pitch.
+- Low confidence goes to a person. Check the sorter by hand on a sample before raising volume.
+- Count against messages delivered, people only.
+
+### Slipping deals and pipeline reviews
+
+- **Keep the original close date.** If the field is overwritten, the slip disappears. Record why a date moved, and whether the buyer agreed to it or the seller hoped for it.
+- **The close date is the last field to change.** Look at what the buyer did: a commitment that passed, a next step with no date, one person only on the buyer's side, the money holder never in a conversation, high seller activity with falling buyer replies, long in stage, a stage that moved with no change in the buyer's behaviour.
+- None of these proves a deal is lost. Each is a question to ask. Set thresholds from your own closed deals, not from a vendor's.
+- A pipeline review, a deal review and a forecast call do three jobs. When they blur, people read the CRM aloud and nobody decides.
+- Ask for evidence, not status: "what did the buyer do since last week?"
+- Every deal discussed leaves with a next move, an owner and a date, or a decision to drop it.
+- **Word a slip alert as a question about the deal, never as a charge against a person.** People hide risk when admitting it costs more than hiding it.
+
+### Scoring and routing
+
+- A score decides who gets attention first. It is not a probability. If nobody can say which action it starts, it is one more number.
+- **Keep fit and intent apart.** One summed number lets a busy contact at the wrong company outrank a quiet one at the right company.
+- **Hard stops sit outside the score:** an opt-out, a current customer, an open deal, a competitor.
+- Keep three states: confirmed match, confirmed mismatch, unknown.
+- Observed is not inferred. A page visit is a fact. "Ready to buy" is a reading of it.
+- Signals go stale. Give them an expiry.
+- Every point value in a published example is someone's guess. Test weights on your own won and lost deals, using only what was known at the moment of scoring.
+- The health check: do higher score bands really convert better than lower ones?
+- **Match the lead to an account before routing.** An account with an owner or an open deal goes to that owner.
+- If sellers keep overriding the score, believe their behaviour before the spreadsheet.
