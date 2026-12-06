@@ -63,3 +63,33 @@ The usual failure is answering fast. A quick design for a misunderstood problem 
 | Writes are heavy | Batch them, or queue them | Split the data across machines |
 | Slow work blocks the user | Do it later, from a queue | Separate workers per kind of work |
 | Users are far away | Serve static files from the edge | More than one region |
+
+## Job 2. Check a design, a plan or a fix
+
+Work in order. A step that does not apply stays on the list as "n/a" with the reason.
+
+1. **Name what must never happen.** A plain design that protects it is right. An elegant one that does not is wrong.
+2. **Map the state.** Every place a fact is kept: saved state, files, the database, a cache, environment values, the image, a queue, a person's head. For each: who writes it and who else can, who reads it and when, what resets it, what happens if it is lost. Each fact needs one home and one owner. Whatever an automated step does must be written back there.
+3. **Walk the time axis.** A quiet day. A broken day when an input cannot be read. The first run after a deploy. Between two runs. Two runs at once that see different values. A value that flips in the middle of a run. After saved state is lost. The busiest day of the year.
+4. **Check at the write, or long before it?** A decision made at the start of a run is stale by the end.
+5. **For each read that can fail, name the safe value:** stop, carry on as before, or carry on with a default. Pick the least bad worst case. Then two questions. Can the system tell "a person chose this" from "I could not read it"? Is the safe value loud, or can it sit stopped for weeks?
+6. **Ask what happens on the way back.** When something paused, held or failing returns, does everything that waited go through at once with nobody looking? The same for retries, replays, restores and backfills.
+7. **Ask what is left half done.** Assume the process dies between any two steps. Will the next run finish it, skip it, or do it twice? Any step that may repeat must be safe to repeat.
+8. **Look for the smallest shape.** Give two or three shapes and compare them on the same points. Prefer one gate that everything passes through, and a path that already exists. If explaining why it is safe takes more than a few sentences, it probably is not.
+9. **Try to break the pick.** Ask for a probe, also for a shape you proposed. Do not accept "the window is short" or "that cannot happen" without measuring.
+10. **Know when the shape is wrong.** If each fix opens a smaller hole, stop fixing. After two fixes that share one idea have failed, write that idea down in one sentence and test it before a third fix.
+11. **Who sees it, and who can change it?** Is the state visible where people already look? Does anything alert? Can anyone tell afterwards who changed it? Does the name promise more than it stops?
+12. **Say what it does not cover:** other writers, hand runs, older paths, other environments.
+
+Add the checks below when they fit: something on a clock, an AI agent, a release or a switch, a live rule.
+
+**Reply:**
+```
+Verdict: holds / holds with named changes / wrong shape
+Must never happen: ...
+The one fact it is safe because of, and its proof level: ...
+Findings, most serious first. Each: trigger, effect, who is hurt, proof level
+Not covered by this design: ...
+Could not check: ...
+Questions only the owner can decide (two options each): ...
+```
