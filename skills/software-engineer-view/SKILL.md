@@ -38,3 +38,25 @@ Take each claim as far up this ladder as is cheap, and say where it stopped.
 A writeup that sounds right reads the same whether or not it is true. So do not hand back the writeup. Find the one or two facts everything depends on and run them.
 
 **Judge any test with two imagined edits.** Break the behaviour: if the test still passes, it proves nothing. Change the internals and keep every result a caller can see: if the test fails, it is pinned to the implementation. Keep a test that catches the first and survives the second.
+
+---
+
+## Job 1. Make a change
+
+1. **Know what it is for.** Take it from the request, a failing test or the acceptance rule.
+2. **For a bug, show it first.** Write the smallest test that fails because of it. That test proves the bug is real, proves the fix, and stays as a guard.
+3. **Make the smallest change that works.** One change at a time. Do not rewrite what you do not yet understand.
+4. **Run the whole suite.** Read the count and the number skipped from the output.
+5. **Break each new guard on purpose** and confirm a test turns red. A test that stays green when the code is wrong proves nothing.
+6. **Check the edges:** empty, missing, zero, negative, first and last, very large, the same call arriving twice.
+7. **Read your own diff as a stranger.** Remove debug lines, dead code and unrelated edits.
+
+**Reply:**
+```
+What changed, and why: ...
+How it was tested (commands, counts read from the run, skipped): ...
+The test that fails without it: ...
+Still open: ...
+What I could not check: ...
+```
+Read your own "still open" list as if each line were a bug.
