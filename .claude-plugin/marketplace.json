@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "thinking-views",
+  "description": "Marketplace for the thinking-views plugin.",
+  "owner": { "name": "Amit Wala", "url": "https://github.com/AmitwalaH" },
+  "plugins": [
+    {
+      "name": "thinking-views",
+      "source": "./",
+      "description": "Four thinking-view skills: GTM engineer, software engineer, system architect and sales team.",
+      "category": "productivity",
+      "tags": ["agent-skills", "code-review", "system-design", "revops", "sales"]
+    }
+  ]
+}
