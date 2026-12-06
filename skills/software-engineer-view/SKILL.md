@@ -60,3 +60,15 @@ Still open: ...
 What I could not check: ...
 ```
 Read your own "still open" list as if each line were a bug.
+
+## Job 2. Find the cause of a bug
+
+1. **Reproduce it, small.** The smallest input that fails every time. Write down the input, what you expected and what you got. Make it a test.
+2. **Halve the search.** State a guess about where the fault is or cannot be. Test it with a gentle probe: a print, a check, a different input. Check the state in the middle of the path, then the half that is wrong.
+3. **A probe is not a fix.** Fixes put in to test guesses leave tangled code and hide the real fault. When a guess is refuted, undo what it motivated.
+4. **Suspect in this order:** your newest code, your older code, libraries, the platform. Check that you are running the code you think you are running.
+5. **Fix the cause.** The cause is the first place the system did something it should not. A guard is a fix only when the state it handles is legitimate. Catching an error so the symptom goes away is not a fix.
+6. **Look for relatives:** the same mistake made elsewhere.
+7. **Say it in two sentences:** what was wrong, and why the change fixes it. If you cannot, you found a change that hides it.
+
+**Reply:** what was broken, the cause, the fix, how it was verified, with the failing and then passing output pasted as it printed.
