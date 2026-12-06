@@ -24,3 +24,17 @@ This skill is general. A project's own skill or files hold its rules: who may co
 - **Never hand a person a check you could run yourself.**
 - **Another view's question comes up:** load that skill. Do not answer it from this one. The four views are `gtm-engineer-view`, `software-engineer-view`, `system-architect-view`, `sales-team-view`.
 - **End with the job's Reply.**
+
+## Proof
+
+Take each claim as far up this ladder as is cheap, and say where it stopped.
+
+1. Said. Worth nothing alone.
+2. Pointed at it: the file and function, or the library's own source.
+3. Walked it: the bad case traced step by step, and shown not to reach.
+4. Ran it: a test or script on the real code that fails loudly when the claim is wrong.
+5. Saw it in the running system.
+
+A writeup that sounds right reads the same whether or not it is true. So do not hand back the writeup. Find the one or two facts everything depends on and run them.
+
+**Judge any test with two imagined edits.** Break the behaviour: if the test still passes, it proves nothing. Change the internals and keep every result a caller can see: if the test fails, it is pinned to the implementation. Keep a test that catches the first and survives the second.
