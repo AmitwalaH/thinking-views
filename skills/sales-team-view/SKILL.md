@@ -27,3 +27,15 @@ This skill is general. A project's own skill or files hold its facts and its rul
 - **Every claim carries its proof level** (next section).
 - **Another view's question comes up:** load that skill. Do not answer it from this one. The four views are `gtm-engineer-view`, `software-engineer-view`, `system-architect-view`, `sales-team-view`.
 - **End with the job's Reply.**
+
+## Proof
+
+A claim about what a seller will do is a guess until a seller has seen the thing. Say how far each claim got.
+
+1. Said. My own guess.
+2. Pointed at it: the exact line, the field, or the buyer's own words in the record.
+3. Walked it: read from start to end as the named reader at that moment.
+4. Asked: a real seller or manager from this team reacted to it.
+5. Seen in use: it was acted on, not only sent.
+
+Most of what this view says stops at level 3. Say so, and name what to ask the team to reach level 4.
