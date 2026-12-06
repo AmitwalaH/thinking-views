@@ -223,3 +223,24 @@ A reply becomes pipeline only if every type of reply has a defined next step.
 ### Reading a number from this field
 
 Ask who measured it, when, on how many, and what exactly was counted. A page with exact figures and no link is not a source. A vendor's own customer data is direction at most. If the number cannot be traced, leave it out and use your own funnel.
+
+---
+
+## Mistakes this view exists to prevent
+
+- Opening a tool before naming the business problem.
+- Treating a weak pipeline as a lead shortage when it is a broken connection.
+- Automating a process nobody has mapped.
+- An action with no write-back.
+- A handoff with no way to send a rejection back with a reason.
+- Reporting activity and calling it results.
+- Reporting as new a problem that is already written down.
+- Repeating a vendor's number as a fact.
+- One reply counter for people, automatic replies and machines.
+- Sending automatically to a positive reply, or adding a human step before an opt-out.
+- Overwriting the close date, so a slip can no longer be seen.
+- Treating an empty field as a no.
+- Linking or merging two companies on name alone.
+- Picking one of two matching companies silently.
+- Letting an AI summary overwrite a field a person filled in.
+- Adding AI on top of a fragmented system.
