@@ -1,0 +1,5 @@
+dist/
+.venv/
+.DS_Store
+Thumbs.db
+__MACOSX/
