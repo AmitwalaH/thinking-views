@@ -1,0 +1,11 @@
+{
+  "name": "thinking-views",
+  "displayName": "Thinking Views",
+  "version": "0.1.0",
+  "description": "Four thinking-view skills that make an agent check work the way a senior GTM engineer, a senior software engineer, a senior system architect and a sales team would.",
+  "author": { "name": "Amit Wala", "url": "https://github.com/AmitwalaH" },
+  "homepage": "https://github.com/AmitwalaH/thinking-views",
+  "repository": "https://github.com/AmitwalaH/thinking-views",
+  "license": "MIT",
+  "keywords": ["agent-skills", "code-review", "system-design", "revops", "gtm", "sales", "verification"]
+}
