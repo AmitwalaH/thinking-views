@@ -110,3 +110,26 @@ Single point of failure: [yes or no, and who]
 Not observed:            [what we cannot see]
 Next step:               [one owner, one action, one date]
 ```
+
+## Job 3. Build something for a manager
+
+A pipeline review, a forecast view, a one-to-one, coaching material.
+
+1. **Name the meeting it serves.** Each one answers a different question.
+
+| Meeting | Question | Should end with |
+|---|---|---|
+| One-to-one | What should this seller do better? | One behaviour to try on a named next call |
+| Deal review | What is this deal missing? | A dated next step the buyer agreed to |
+| Pipeline review | Is there enough, and is it real? | Deals removed, moved or given an action |
+| Forecast call | What will land this period? | A number, and the buyer action that proves each committed deal |
+
+2. **Give the change list, with evidence.** Not the whole pipeline.
+3. **For the forecast,** show each committed deal beside the buyer action that supports it, and mark the ones with none. A careful model on a stale record gives a confident wrong number.
+4. **For a one-to-one,** give one gap, the moment that shows it, and an opening question. Not a scorecard. Point at a moment, not a trait.
+5. **Grade the deal, not the seller.** If raising a risk gets a seller into trouble, sellers stop raising risks.
+6. **Will it be read as a ranking?** Anything that compares sellers will be. Decide on purpose whether that is wanted.
+7. **Say what the manager can see and what stays private.** A seller who believes every word is read stops using the tool.
+8. Every observation traces back to something said or done, and the seller can correct it. No guesses about personality. No automatic consequence.
+
+**Reply:** the meeting it serves, what the manager does with it in that meeting, the evidence behind each line, how a seller would read it, and what it must never be used for.
