@@ -1,0 +1,9 @@
+# Every file needs my review.
+* @AmitwalaH
+
+# Named again so a later rule can't drop them.
+/.github/ @AmitwalaH
+/.claude-plugin/ @AmitwalaH
+/scripts/ @AmitwalaH
+/skills/ @AmitwalaH
+/LICENSE @AmitwalaH
