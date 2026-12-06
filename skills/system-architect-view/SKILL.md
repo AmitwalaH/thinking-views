@@ -93,3 +93,67 @@ Not covered by this design: ...
 Could not check: ...
 Questions only the owner can decide (two options each): ...
 ```
+
+---
+
+## Checks to add
+
+### Something that runs on a clock
+
+Nobody watches it. It fails in a few known ways: it never started, it ran twice, it ran on top of itself, it hung, or it "succeeded" without doing its work.
+
+| Check | What it prevents |
+|---|---|
+| It fails loudly | Failures nobody sees |
+| It is safe to repeat | Duplicates on a retry or a hand re-run |
+| It cannot run on top of itself | Double work when a run outlasts its interval |
+| It has a time limit | A hung run that blocks every later run |
+| That limit counts everything: each call, each wait, each retry. One place owns it, and every client asks it how much time is left | A limit on waits only, which slow failures walk straight past |
+| Each outside call has its own timeout, shorter than the time left | One hung call that eats the whole run |
+| It retries only what is temporary, a few times, then reports | Repeated side effects |
+| Only one layer retries. Read what each library already retries by default before adding your own | A library and your own loop multiplying each other's tries and waits |
+| It checks its result, not only that it finished | A "successful" run that read an empty file |
+| Something outside the job notices a run that did not arrive | A job that silently stopped |
+| The alert reaches a person who will act, and that route was tested | Alerts nobody reads |
+
+- A plain clock scheduler has no memory. A run due while the machine was down is lost. Process "everything since the last success", not "the last 24 hours".
+- Take the period as an input. Never read "now" inside the logic, or no past period can be run again.
+- Replace a whole slice, or write by key. Write to a temporary name and rename when complete.
+- Give outside effects (an email, a payment, a message) a unique key that the receiver checks.
+- Keep the raw input exactly as it arrived. A correction is a new record, never an overwrite.
+- Two times exist: when it happened and when it arrived. Keep both. Decide how late still counts, and never drop late data silently.
+- Re-running history is normal work. Build the new version beside the live one, compare counts and totals, then switch readers over. Never rebuild straight over the live output.
+- One bad record should neither stop the run nor disappear. Set it aside with the reason.
+- Watch the data, not only the job: how fresh, how much against normal, whether its shape changed. A source can return nothing and still report success.
+- One fixed timezone. Check the exact meaning of a schedule expression in the tool's own documentation.
+
+### An AI agent
+
+- **Use the simplest thing that works.** One model call first. A fixed workflow when the steps are known. An agent only when the path cannot be known in advance, the result can be checked, and a mistake is cheap to notice and undo.
+- **Tools matter more than the prompt.** Clear names, an example, the edge cases. Shape inputs so the wrong call is hard to make. Fewer tools.
+- **Give it limits:** steps, budget, time. It stops for a person before anything that cannot be undone.
+- **Text is not trusted.** A model follows instructions it finds in what it reads, whoever wrote them. No filter fixes this reliably. So look for three powers in one session:
+
+| Power | How to shrink it |
+|---|---|
+| It reads content an outsider can influence | Do that reading in a separate agent with nothing else |
+| It can reach private data or sensitive systems | Least access, read-only, only the fields needed |
+| It can send something out or change something | A fixed list of destinations, approval by a person |
+
+  Any two is lower risk. All three together means an outsider can steal data or cause actions. Keep each session to two.
+- "Send out" is wider than it looks: a web request, a link, an image that loads, an invite, a shared file.
+- A rule written in a prompt lowers the odds. It is not a lock. A lock is a tool the agent does not have.
+
+### A release or a switch
+
+- Putting code live and turning a feature on are two acts. A switch does the second without a release.
+- Off means the old behaviour, on means the new. Everywhere.
+- Ask the question in one place in the code. Make the current state visible, with an owner.
+- Test two states: the settings about to go live, and the fallback.
+- Widen slowly: internal users, a small share, everyone.
+- Create the removal task when you create the switch. A forgotten switch that still changes behaviour is a trap.
+- Changing a schema with no downtime: add the new beside the old, write both, backfill, switch reads, remove the old last. Each step alone and reversible.
+
+### A live rule (a threshold, a scoring rule, a routing rule, a prompt)
+
+Changing one is a release. Ask: is there a record of what it was, who changed it and why? Was its effect shown on real data first? Can it be rolled back? A wrong rule run on a schedule repeats the mistake on every run, and nothing looks broken. The safe pattern: the system proposes a change and shows its effect, and a person approves.
