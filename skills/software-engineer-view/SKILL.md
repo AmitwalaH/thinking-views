@@ -197,3 +197,11 @@ When a check fails, go back to the earliest stage that can fix the cause. Patchi
 - **Coverage is a floor, not a score.** It says which lines ran, not whether any check would notice a wrong answer.
 - **For a rule that must hold for every input, write a property test.** State the rule once and let the tool try many random cases. Say the bound you expect before you run it.
 - Push each check down to the cheapest layer that can catch that failure.
+
+## Errors and input checking
+
+- **Check hard at the edge of the system, trust inside it.** Re-checking the same input at every layer doubles the code and makes bugs quieter.
+- **When something goes wrong, choose on purpose.** Stop and report is the default. Substitute a value only when a default is truly correct. Logging is not handling.
+- Never an empty catch. Catch the narrowest error you can. Keep the original error attached when you raise your own.
+- A check that can be switched off in release runs is for bugs, never for outside input.
+- Give the user a plain message. Keep the trace in the log.
