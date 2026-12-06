@@ -175,3 +175,25 @@ A rename, a removal, a type change or a split, in a database or an interface. Ol
 When a check fails, go back to the earliest stage that can fix the cause. Patching code around a wrong assumption makes it worse.
 
 **Reply:** the task contract, what the agent may not do, and how its result will be judged.
+
+---
+
+## Tests
+
+- **A test is a promise about behaviour.** Drive the code through its public surface and check what a caller can see. One behaviour per test, not one check per test.
+- **If the code's job is an effect, check the effect.** A test of a guard that should stop a write must check what the stand-in received, not only what state was saved.
+- **Stand in only for what you cannot control:** the network, the clock, a paid service. A test that needs five stand-ins describes today's call graph.
+- **Stand in at the network, not at the library.** Where your code wraps an outside library, at least one test runs the real library over a fake network. A fake of the library hides what the library does by itself, such as its own retries and waits.
+- **A fake clock must also move inside calls.** If only sleeps advance it, a slow failure costs nothing in the test and everything in production.
+
+| Kind | What it does | Use when |
+|---|---|---|
+| Stub | Returns a fixed answer | The dependency supplies data |
+| Mock | Records how it was called and checks it | The dependency receives an effect |
+| Fake | A small working version | A dependency with state, used across many tests |
+
+- Build stub answers from real captured responses, the failure ones too. A fake drifts from the real thing, so run the same small checks against both.
+- **The same result every time.** Pass the clock in. Each test builds its own world. No test depends on another. No real network, no sleeps used as waits.
+- **Coverage is a floor, not a score.** It says which lines ran, not whether any check would notice a wrong answer.
+- **For a rule that must hold for every input, write a property test.** State the rule once and let the tool try many random cases. Say the bound you expect before you run it.
+- Push each check down to the cheapest layer that can catch that failure.
