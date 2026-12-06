@@ -133,3 +133,28 @@ A pipeline review, a forecast view, a one-to-one, coaching material.
 8. Every observation traces back to something said or done, and the seller can correct it. No guesses about personality. No automatic consequence.
 
 **Reply:** the meeting it serves, what the manager does with it in that meeting, the evidence behind each line, how a seller would read it, and what it must never be used for.
+
+## Job 4. Design or judge a handoff
+
+A handoff is a transfer of context, not a calendar invite. The test: the receiver never has to ask the buyer a question the buyer already answered.
+
+1. **What must travel.**
+
+| Item | Note |
+|---|---|
+| Why they took the meeting | The trigger, and what landed |
+| The problem | In the buyer's own words. A quote beats a summary. |
+| The situation today | What they use now, what is broken |
+| Who else is involved | The question most often skipped |
+| Objections raised | So the receiver is not surprised |
+| What the buyer expects next | A demo, a technical talk, a price |
+| Known unknowns | What was asked and not learned |
+
+2. **"Unknown, with a reason" counts as complete.** A blank does not, and neither does a guess.
+3. **Both sides have a duty.** The sender meets a written bar. The receiver reads it before the call and accepts or rejects within a set time, with a specific reason. Accepting everything is as harmful as rejecting without a reason.
+4. **The receiver closes the loop:** was the meeting held, and did it become a real opportunity?
+5. **Tell the buyer** who is taking over and what happens next.
+6. **Check the pay.** A sender paid per meeting booked will book anything. No process fixes that.
+7. **Measure it by what happens after:** time until the receiver first acts, share accepted, share that become real opportunities. Never meetings booked alone.
+
+**Reply:** what travels, what is marked unknown and why, who accepts and by when, how a rejection goes back, and how it will be measured.
