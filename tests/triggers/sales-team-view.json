@@ -1,0 +1,86 @@
+[
+  {
+    "query": "Here is the deal record and the last three call notes. Is this deal real, and who are we missing on the buyer side?\n\nRecord: stage 'Negotiation', amount 80k, close date this month, 6 contacts.\nCall 1: project lead, likes the product.\nCall 2: project lead, asks for a discount.\nCall 3: project lead, says 'we just need sign-off', no date given.",
+    "should_trigger": true
+  },
+  {
+    "query": "Rewrite this deal risk alert so the seller knows what to do in ten seconds and does not feel blamed:\n\n\"ALERT: Deal stalled. Rep failed to update next step for 14 days. Escalated to manager.\"",
+    "should_trigger": true
+  },
+  {
+    "query": "Build the agenda and one-page view for Monday's forecast call, with the buyer evidence behind each committed deal. The committed deals are:\n\n1. 120k, buyer signed the security review last week.\n2. 60k, champion said 'should be fine', no meeting since.\n3. 45k, contract with the buyer's legal team, redlines returned yesterday.",
+    "should_trigger": true
+  },
+  {
+    "query": "Draft a handoff note template from meeting setter to account executive so the buyer never has to repeat what they already said.",
+    "should_trigger": true
+  },
+  {
+    "query": "We are adding a required field to every open deal: 'Next step', free text, and the deal cannot be saved without it. Will sellers fill it in honestly, or work around it? Suggest changes.",
+    "should_trigger": true
+  },
+  {
+    "query": "Prepare coaching notes for a one-to-one with a seller whose deals stall after the first demo.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our deal depends on one friendly contact. Plan how to reach the person who controls the budget.",
+    "should_trigger": true
+  },
+  {
+    "query": "Judge this call brief: would an account executive read it five minutes before the call, and what would they skip?\n\n\"Company overview (3 paragraphs from their website). Funding history. 14 recent news items. Attendee: head of operations. Last contact: demo 3 weeks ago. Open question from the demo: integration with their billing system.\"",
+    "should_trigger": true
+  },
+  {
+    "query": "Deals keep closing on the first day of each quarter. What could explain it, and how should we read that data?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our slip alert fires on every deal whose close date moved, and sellers have started ignoring it. Fix it so they trust it again.",
+    "should_trigger": true,
+    "either": [
+      "sales-team-view",
+      "gtm-engineer-view"
+    ]
+  },
+  {
+    "query": "Design a workflow that routes positive replies to the right owner and writes the result back to the CRM.",
+    "should_trigger": false
+  },
+  {
+    "query": "Set up duplicate matching between our marketing automation tool and the CRM.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review this code that builds and sends the deal risk alerts.\n\nfor deal in open_deals():\n    if deal.days_since_activity > 14:\n        send(deal.owner, f\"{deal.owner.name} has ignored {deal.name} for {deal.days_since_activity} days\")\n",
+    "should_trigger": false
+  },
+  {
+    "query": "The alert job runs every hour with nobody watching. Design it so it never sends the same alert twice.",
+    "should_trigger": false
+  },
+  {
+    "query": "Should our lead score keep fit and intent separate, or combine them into one number?",
+    "should_trigger": false
+  },
+  {
+    "query": "Debug why the forecast dashboard query times out on the full data set.\n\nSELECT d.id, d.amount, (SELECT max(created_at) FROM activities a WHERE a.deal_id = d.id) AS last_activity\nFROM deals d\nWHERE d.stage <> 'closed'\nORDER BY last_activity;\n\ndeals has 2 million rows, activities has 300 million rows and no index on deal_id.",
+    "should_trigger": false
+  },
+  {
+    "query": "Choose a queue for processing call transcripts at scale.",
+    "should_trigger": false
+  },
+  {
+    "query": "Check our cold email deliverability before next week's large send.",
+    "should_trigger": false
+  },
+  {
+    "query": "Convert this table of monthly numbers into a bar chart:\n\nmonth, new deals\nJan, 14\nFeb, 19\nMar, 11\nApr, 23",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the plural of the word datum?",
+    "should_trigger": false
+  }
+]

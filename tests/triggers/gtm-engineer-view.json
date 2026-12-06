@@ -1,0 +1,86 @@
+[
+  {
+    "query": "Our inbound demo requests take hours to reach a seller. Map the path from form submit to the first real reply, find where the time goes, and tell me what to fix first.",
+    "should_trigger": true
+  },
+  {
+    "query": "Every time marketing imports an event list we get duplicate companies in the CRM. Design a way to match new leads to existing accounts without merging the wrong ones.",
+    "should_trigger": true
+  },
+  {
+    "query": "Design a workflow that sorts replies to our cold email sequences into types and routes each one, including opt-outs, referrals and out-of-office replies.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our lead score ranks busy students above quiet buyers at our best-fit accounts. Here is how it is built today:\n\n- +10 per email open, +15 per page visit, +25 per content download\n- +20 if the company has more than 200 staff\n- +10 if the job title contains 'manager'\n- MQL at 60 points\n\nReview how the score is built and propose a better structure.",
+    "should_trigger": true
+  },
+  {
+    "query": "We start cold email from a new domain next month. Walk me through the SPF, DKIM and DMARC setup, a ramp plan, and what to check before the first large send.",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit the handoff from our meeting setters to account executives. Today the setter books the meeting in a shared calendar, adds the contact to the CRM with the stage 'Meeting booked', and posts the company name in a team channel. There is no notes field and no way to reject a meeting. What should travel with each meeting, who accepts it, and how should a rejection go back?",
+    "should_trigger": true
+  },
+  {
+    "query": "We bought an AI notetaker. Decide which CRM fields it may write by itself and which ones a seller must confirm first.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our pipeline looks big but we keep missing the number. Here is one deal as the records show it:\n\n- Day 1: form fill, lead created, owner unassigned for 2 days\n- Day 9: first call logged, stage set to 'Discovery'\n- Day 30: stage 'Proposal', amount 40k, close date end of quarter\n- Day 75: no activity since day 31, still 'Proposal', close date moved twice, still in the commit forecast\n\nTrace this deal from first touch to the forecast and find where the system breaks.",
+    "should_trigger": true
+  },
+  {
+    "query": "We pay for six sales and marketing tools and have budget for three: a CRM, an email sequencing tool, a data enrichment tool, a call recorder, a website visitor tracker and a reporting dashboard built on a spreadsheet export. For each one, work out which decision it supports and recommend what to keep.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our enrichment job writes new firmographic data into the CRM every hour with nobody watching. What could go wrong with the data and the job?",
+    "should_trigger": true,
+    "either": [
+      "gtm-engineer-view",
+      "system-architect-view"
+    ]
+  },
+  {
+    "query": "Rewrite this deal risk alert so a seller reading it before a call knows what to do and does not feel blamed:\n\n\"RISK: You have not logged activity on this deal for 21 days. Close date is in 9 days. Update the CRM now.\"",
+    "should_trigger": false
+  },
+  {
+    "query": "Here are the call notes for our biggest open deal. Who are we missing on the buyer side, and is there a real champion?\n\nCall 1: ops lead keen, says the current process wastes 10 hours a week.\nCall 2: ops lead again, asks for pricing, mentions 'my boss will want to see numbers'.\nCall 3: ops lead and an IT analyst, security questions, analyst asks who signs off on vendors.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review this Python diff that adds retry logic to the CRM sync script and tell me if it is safe to merge.\n\n-    resp = requests.post(url, json=record)\n+    for attempt in range(5):\n+        try:\n+            resp = requests.post(url, json=record)\n+            break\n+        except Exception:\n+            time.sleep(1)\n",
+    "should_trigger": false
+  },
+  {
+    "query": "Write unit tests for this function that parses the headers of inbound email replies.\n\ndef reply_meta(headers):\n    return {\n        \"in_reply_to\": headers.get(\"In-Reply-To\", \"\").strip(\"<>\"),\n        \"auto\": headers.get(\"Auto-Submitted\", \"no\") != \"no\",\n    }\n",
+    "should_trigger": false
+  },
+  {
+    "query": "Prepare coaching notes for a one-to-one with a seller whose deals keep stalling after the first demo.",
+    "should_trigger": false
+  },
+  {
+    "query": "Design the system architecture for a service that ingests 50,000 webhook events a minute and never loses one.",
+    "should_trigger": false
+  },
+  {
+    "query": "Our webhook handler for form submissions throws a KeyError on some payloads. Find the bug and fix it.\n\ndef on_form(payload):\n    email = payload[\"fields\"][\"email\"]\n    company = payload[\"fields\"][\"company\"]\n    return create_lead(email, company)\n\nSome forms do not have a company field.",
+    "should_trigger": false
+  },
+  {
+    "query": "Build a one-page view for the sales manager's forecast call that shows each committed deal and the buyer action behind it.",
+    "should_trigger": false
+  },
+  {
+    "query": "Translate this product page text into Spanish:\n\n\"Plan your week in one place. Drag tasks onto your calendar, share a view with your team, and see what is late at a glance.\"",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarise this article in three bullet points:\n\n\"The first telephone calls in the 1870s ran over single wires between two fixed points. Switchboards soon let operators connect many lines by hand. Automatic exchanges replaced most operators during the twentieth century, and long-distance calls moved from copper to microwave links and later to fibre.\"",
+    "should_trigger": false
+  }
+]

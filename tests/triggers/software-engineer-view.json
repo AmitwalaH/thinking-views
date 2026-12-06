@@ -1,0 +1,90 @@
+[
+  {
+    "query": "Review this pull request diff and tell me if it is ready to merge. The request was: round invoice totals to 2 decimal places.\n\n--- a/billing/totals.py\n+++ b/billing/totals.py\n@@ def invoice_total(lines):\n-    return sum(l.price * l.qty for l in lines)\n+    total = 0\n+    for l in lines:\n+        total += round(l.price * l.qty, 2)\n+    return total\n",
+    "should_trigger": true
+  },
+  {
+    "query": "This test passes locally but fails in CI about one run in five. Find the cause and fix it.\n\ndef parse_day(text):\n    return datetime.strptime(text, \"%Y-%m-%d\").date()\n\ndef test_parse_today():\n    assert parse_day(datetime.now().strftime(\"%Y-%m-%d\")) == date.today()\n\nCI runs in UTC. The failures happen near midnight.",
+    "should_trigger": true
+  },
+  {
+    "query": "I need to rename the column user_email to email in a table that three services read. Plan the steps so nothing breaks during the release.",
+    "should_trigger": true
+  },
+  {
+    "query": "I have to refactor this billing function. It has no tests, and other code depends on what it returns today. Show me how to change it safely.\n\ndef charge(user, amount):\n    if amount <= 0: return None\n    if user.credit >= amount:\n        user.credit -= amount\n        return \"credit\"\n    if user.card and amount < 10000:\n        gateway.charge(user.card, amount)\n        return \"card\"\n    return False\n",
+    "should_trigger": true
+  },
+  {
+    "query": "An AI coding agent wrote this patch and its test. Check whether the test actually proves the change works.\n\ndef is_valid_email(s):\n    return \"@\" in s\n\ndef test_is_valid_email():\n    assert is_valid_email(\"a@example.com\")\n",
+    "should_trigger": true
+  },
+  {
+    "query": "Add input validation to this signup endpoint and write tests that would fail without it.\n\n@app.post(\"/signup\")\ndef signup(body: dict):\n    user = User(email=body[\"email\"], age=body[\"age\"])\n    db.save(user)\n    return {\"id\": user.id}\n",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a task brief for a coding agent to add cursor pagination to our search endpoint, with acceptance checks.",
+    "should_trigger": true
+  },
+  {
+    "query": "I inherited this service. Trace how one request flows from the handler to the database write, and tell me what surprised you.\n\ndef handle(req):\n    order = load_order(req.json[\"id\"])\n    if order.status == \"paid\":\n        return 200\n    apply_discount(order)\n    save(order)\n    notify(order)\n    return 202\n\ndef apply_discount(order):\n    if order.total > 100:\n        order.total *= 0.9\n",
+    "should_trigger": true
+  },
+  {
+    "query": "Are these tests any good?\n\ndef test_checkout(mocker):\n    cart = mocker.Mock()\n    pay = mocker.Mock()\n    checkout(cart, pay)\n    assert cart.method_calls[0][0] == \"lock\"\n    assert pay.method_calls[0][0] == \"authorize\"\n    assert cart.method_calls[1][0] == \"clear\"\n",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this migration for a 200-million-row orders table and tell me if it is safe to run in production.\n\nALTER TABLE orders ADD COLUMN region text NOT NULL DEFAULT 'eu';\nCREATE INDEX orders_region_idx ON orders (region);\n",
+    "should_trigger": true,
+    "either": [
+      "software-engineer-view",
+      "system-architect-view"
+    ]
+  },
+  {
+    "query": "Design the architecture for a notification service that must handle ten thousand events a second.",
+    "should_trigger": false
+  },
+  {
+    "query": "Should we put a cache or a read replica in front of our reporting database? Compare the options.",
+    "should_trigger": false
+  },
+  {
+    "query": "Our scheduled cleanup job sometimes overlaps with the previous run. What could break, and how should the job be shaped?",
+    "should_trigger": false,
+    "either": [
+      "system-architect-view",
+      "software-engineer-view"
+    ]
+  },
+  {
+    "query": "Is our handoff from meeting setters to account executives set up well?",
+    "should_trigger": false
+  },
+  {
+    "query": "Will sellers actually read this weekly pipeline email, or will they ignore it?",
+    "should_trigger": false
+  },
+  {
+    "query": "Design how our support AI agent should choose tools and when it must stop and ask a person.",
+    "should_trigger": false
+  },
+  {
+    "query": "Decide whether we should automate the sorting of replies to our outbound campaigns.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain what a Python list comprehension is in one sentence.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a short poem about autumn leaves.",
+    "should_trigger": false
+  },
+  {
+    "query": "What does the HTTP status code 418 mean?",
+    "should_trigger": false
+  }
+]
