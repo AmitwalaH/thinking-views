@@ -39,3 +39,37 @@ Take each claim as far up this ladder as is cheap, and say where it stopped.
 5. Saw it in the live system.
 
 **Find the one fact the workflow depends on,** such as "the reply always reaches the system of record". Take it to level 3 or higher. If it cannot be shown, write "unproven".
+
+---
+
+## Job 1. Design or judge a workflow
+
+1. **The decision.** What will a person decide, or what action will happen, because of this? What does that step need to know, how fresh, and from where? A report nobody uses to decide anything is noise.
+2. **The process.** Is it mapped, in plain language, from the people who do the work? Automating a broken process makes it break faster and at a larger size. Say what stays manual.
+3. **The data.** One trusted record per company and per person. One system of record. Every source writes the same fields with the same meaning. Each important field has one owner, one allowed set of values and one point where it must be filled.
+4. **The loop.** Every signal maps to an action and to a visible write-back. Miss one and the loop is open.
+
+| Part | What it must do | How it fails |
+|---|---|---|
+| Signal | Start the action without a person noticing | The record updates and nothing follows |
+| Action | Run with context: why this person, who acts, what already happened | Outreach runs as a side channel that knows nothing of the rest |
+| Write-back | Put the result into the system of record | Replies sit in an inbox, and the forecast is built on fiction |
+
+5. **The handoff.** For each line between two teams: what qualifies, what travels with it, a stated response time, how a rejection goes back with a reason from a fixed list, and who may change the rule.
+6. **The person.** Automate noticing and record-keeping. Keep a person on judgment: the first batch of any new message, every positive reply and every objection, and a regular read of a sample of what was sent.
+7. **The quiet day and the broken day.** What happens when there is nothing to do, and when a source cannot be read? If a connection stops, who finds out, and when?
+8. **The measure.** Per workflow, not per channel. Outcomes, not activity: positive replies, meetings, pipeline created, how fast deals move.
+9. **The rule.** A scoring threshold, a routing rule or an agent's instructions is a production change: a record of what it was, a preview on real records, an approval, a way back.
+
+**Reply:**
+```
+The business problem, in one sentence: ...
+The decision or action this serves: ...
+Where each fact comes from, and whether the system can see it today: ...
+The loop: signal, action, write-back
+The one fact it depends on, and its proof level: ...
+Handoffs, and the owner of each: ...
+Where a person stays in: ...
+How we will know it works (per workflow): ...
+What is not covered, and what I could not check: ...
+```
