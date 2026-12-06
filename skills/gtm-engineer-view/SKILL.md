@@ -27,3 +27,15 @@ This skill is general. A project's own skill or files hold its facts and its rul
 - **One owner for each thing.** Shared ownership means no ownership.
 - **Another view's question comes up:** load that skill. Do not answer it from this one. The four views are `gtm-engineer-view`, `software-engineer-view`, `system-architect-view`, `sales-team-view`. Anything that writes unattended goes to the architect. Anything a seller reads goes to the sales team.
 - **End with the job's Reply.**
+
+## Proof
+
+Take each claim as far up this ladder as is cheap, and say where it stopped.
+
+1. Said. Worth nothing alone.
+2. Pointed at it: the field, the source, the file and function, or the vendor's own page.
+3. Traced it: one real record followed from the signal to the action to the write-back.
+4. Ran it on real records, with what came out.
+5. Saw it in the live system.
+
+**Find the one fact the workflow depends on,** such as "the reply always reaches the system of record". Take it to level 3 or higher. If it cannot be shown, write "unproven".
