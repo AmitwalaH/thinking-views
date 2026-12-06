@@ -157,3 +157,34 @@ Nobody watches it. It fails in a few known ways: it never started, it ran twice,
 ### A live rule (a threshold, a scoring rule, a routing rule, a prompt)
 
 Changing one is a release. Ask: is there a record of what it was, who changed it and why? Was its effect shown on real data first? Can it be rolled back? A wrong rule run on a schedule repeats the mistake on every run, and nothing looks broken. The safe pattern: the system proposes a change and shows its effect, and a person approves.
+
+---
+
+## Building blocks, and what each costs
+
+Choose by the property you need. Confirm a product's current behaviour in its own documentation.
+
+| Block | Buys | Costs |
+|---|---|---|
+| More machines behind a load balancer | No real ceiling, no single point of failure | Shared state, more to run |
+| Servers that keep no state | Add, remove and replace freely | State must live somewhere else |
+| Index | A lookup in place of a scan | Slower writes |
+| Cache | Speed | Staleness. Decide how stale is acceptable first. A popular entry expiring can stampede the store. |
+| Read copies of the database | Read capacity | Reads can be slightly old |
+| Splitting data across machines | Write capacity | Costly to build, painful to change. Use up the simpler steps first. |
+| Queue | Smooths spikes, keeps work until done | Later, not now. Items that keep failing need a side queue for a person. |
+| Retry with growing waits and randomness | Survives short faults | Every write must be safe to receive twice. Charge every try and every wait to one deadline, or a failure that arrives slowly is paid many times. |
+| Circuit breaker | A failing dependency gets room to recover | One more state to watch |
+| Lock across machines | One holder at a time | Needs a time limit, and a rising number the resource checks. Prefer a versioned update or one worker per key. |
+| Steps with undo across services | No lock held across services | Each step needs its compensating step |
+| Splitting one program into services | Teams release on their own | Delay, operations, hard to undo. "Should we split?" is usually "not yet". |
+| More than one region | Closer to users, survives a region | Expensive and hard |
+
+- **Exactly once does not exist in practice.** Deliver at least once to a receiver that is safe to call twice.
+- **Clock times from different machines** cannot order events on their own.
+- **Strict correctness where a stale read does harm** (money, stock, permissions). "Correct soon" elsewhere.
+- **An API is a contract.** Change what is behind it freely. Add to the contract in preference to altering it.
+- **A handoff between teams or systems is a contract too:** what qualifies, what travels with it, how fast the receiver responds, how a rejection goes back.
+- **Who are you, and what may you do,** are two questions. Do not let one stand in for the other.
+- **Averages hide pain.** Look at the slowest few percent.
+- **Buy the general parts. Build only what is specific to the business.** The best design for a small team is one the team can run at night.
