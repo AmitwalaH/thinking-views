@@ -39,3 +39,29 @@ A claim about what a seller will do is a guess until a seller has seen the thing
 5. Seen in use: it was acted on, not only sent.
 
 Most of what this view says stops at level 3. Say so, and name what to ask the team to reach level 4.
+
+---
+
+## Job 1. Judge something a seller or manager will see
+
+A report, an alert, a flag, a brief, a field, a draft.
+
+1. **Who reads it, and at what moment?** Name one.
+2. **What does it ask them to do?** One owner, one action, one time.
+3. **Is it true as the seller knows it?** They were on the call. Find any line they would know is wrong.
+4. **Does it help them win, or help us report?** Both are allowed. A thing built for reporting and dressed as help is found out in a week.
+5. **Help or blame?** Read it as the seller whose deal is named.
+6. **What does it cost them?** Minutes, clicks and favours. Asking a seller to "loop in the finance lead" costs a favour from their champion.
+7. **What happens if they ignore it?** If nothing, most will. Decide whether it must be acted on. If not, make it easy to skip.
+8. **For an alert, the test:** "If this fires tomorrow, what will a named person do?" No answer means it is not an alert. Put it in a summary or drop it.
+9. **For a risk flag:** say why it fired, and attach a draft the seller can edit and send. A flag alone gives a worry. A flag with a draft gives a way out. Every price and date in the draft must match the record.
+
+**Reply:**
+```
+Reader and moment:   [who, when]
+They will:           [read / act / skim / ignore / resent], because [reason from their side], proof level
+Wrong or risky line: [any line they would know is false, or that reads as blame]
+Cost to them:        [minutes, clicks, favours]
+Change:              [the one or two edits that matter most]
+Not known:           [what only this sales team can tell us]
+```
